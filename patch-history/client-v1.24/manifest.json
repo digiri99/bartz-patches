@@ -1,0 +1,313 @@
+{
+  "schemaVersion": 1,
+  "version": "2027.01.01",
+  "displayVersion": "1.24",
+  "files": [
+    {
+      "path": "SysTextures/BartzCooldownRing.utx",
+      "size": 412008,
+      "sha256": "ad2b9a05a44cede95a732581ca5613e5029c4cdff7b724a574c3e226fc883ffd",
+      "url": "SysTextures-BartzCooldownRing.utx"
+    },
+    {
+      "path": "SysTextures/BartzInventoryGrade.utx",
+      "size": 648544,
+      "sha256": "5a7f324e1626c16a59fef1d734b988f41d08d08849535fbbd0f9e69ed9235e38",
+      "url": "SysTextures-BartzInventoryGrade.utx"
+    },
+    {
+      "path": "SysTextures/BartzSynthesisStars.utx",
+      "size": 21168,
+      "sha256": "fde246b0566019f4629bf11b9a4cd61817e84b80d45c5be5252342c35776db26",
+      "url": "SysTextures-BartzSynthesisStars.utx"
+    },
+    {
+      "path": "SysTextures/BartzSynthesisResult.utx",
+      "size": 1057297,
+      "sha256": "3f416d18776e63c8d9193a8de6ba0d2d335a9b485b53409f683f2f3d1a36e938",
+      "url": "SysTextures-BartzSynthesisResult.utx"
+    },
+    {
+      "path": "system/Interface.xdat",
+      "size": 2361155,
+      "sha256": "c58dd9371be17b352a90cadcdff25b10c94f854327331600a0cc4a3356008359",
+      "url": "system-client-v1.2-Interface.xdat"
+    },
+    {
+      "path": "system/NanumGothicBold.ttf",
+      "size": 3449904,
+      "sha256": "6ce2f8514b2242a7fcfc1eb9217ae2406e0f206ec98676be55288be83bfa6281",
+      "url": "system-NanumGothicBold.ttf"
+    },
+    {
+      "path": "system/Lineage2.ttf",
+      "size": 3800256,
+      "sha256": "4966e06a2c80481d025a93474e3eccf441e4ef2108314ee401155bfb0deaa9f8",
+      "url": "system-Lineage2.ttf"
+    },
+    {
+      "path": "system/NanumGothic-OFL.txt",
+      "size": 4534,
+      "sha256": "eeacf16032901d0ed0456876ec77b8f0fda6b3fecec7d972f8543eb602e6c30f",
+      "url": "system-NanumGothic-OFL.txt"
+    },
+    {
+      "path": "system/weapongrp.dat",
+      "size": 394416,
+      "sha256": "8d10d2ebbc6679535120b81b9837c0f22bbcad85099ce578303e5e887c20a618",
+      "url": "system-weapongrp.dat"
+    },
+    {
+      "path": "SysTextures/LineageWeaponsTex.utx",
+      "size": 95885998,
+      "sha256": "d151e6f2a1572f939597a4dd2c29bece35d8838b0366d24353e4dd2e38bab28e",
+      "url": "SysTextures-LineageWeaponsTex.utx"
+    },
+    {
+      "path": "SysTextures/BranchSys2.utx",
+      "size": 59591092,
+      "sha256": "97fb24934f2d4bf24221859d69a66143e4cd25450c82e1fc4d01363e643be497",
+      "url": "SysTextures-BranchSys2.utx"
+    },
+    {
+      "path": "system/Interface.u",
+      "size": 9590828,
+      "sha256": "32f34589b8fb0e0819ba4542fb50cf5a9d592f8174b98d4d87cf665797c4c700",
+      "url": "system-client-v1.12-Interface.u"
+    },
+    {
+      "path": "system/skillname-k.dat",
+      "size": 775728,
+      "sha256": "a350c4d869a00b6cbae3213a1a4aa547f3fe387a74b0c5fd086d6768db59dae1",
+      "url": "system-client-v1.24-skillname-k.dat"
+    },
+    {
+      "path": "system/skillgrp.dat",
+      "size": 381744,
+      "sha256": "08f3bf33d10cd0c9f1dacaa8b366b03ec8c71a1f655258e50b20bcb72ab9cf85",
+      "url": "system-client-v1.24-skillgrp.dat"
+    },
+    {
+      "path": "system/systemmsg-k.dat",
+      "size": 73776,
+      "sha256": "33f530230addf51813a6e058600eb9c97665569e834f933665a48ef7889ac358",
+      "url": "system-2026.12.05.1-systemmsg-k.dat"
+    },
+    {
+      "path": "system/systemmsg-ks.dat",
+      "size": 73776,
+      "sha256": "f7a6195f1b23f66d2f4a8323cee5754f4efb95dafa486808aa0744c5d66adc75",
+      "url": "system-2026.12.05.1-systemmsg-ks.dat"
+    },
+    {
+      "path": "SysTextures/BartzFourKingsUI.utx",
+      "size": 131640,
+      "sha256": "6f16f159cff6913d4bc4e299013bf1cce1364b0811adc0982a60380ad2d653aa",
+      "url": "SysTextures-2026.12.05.2-BartzFourKingsUI.utx"
+    },
+    {
+      "path": "system/ItemName-k.dat",
+      "size": 520624,
+      "sha256": "d04ac0a6d1ac2232ddcfac534b4250ac6a101543e3ecae43b68e88c37517147f",
+      "url": "system-client-v1.24-ItemName-k.dat"
+    },
+    {
+      "path": "system/etcitemgrp.dat",
+      "size": 190640,
+      "sha256": "9e92b00143664a691d77d872e273c73cfca68ae4fcba978a32c97852504de8ed",
+      "url": "system-client-v1.24-etcitemgrp.dat"
+    },
+    {
+      "path": "system/armorgrp.dat",
+      "size": 682672,
+      "sha256": "4a9dd1fe3e2f61bf54fcd1d1abb6b1ad846f45a51eaee809cd92f01174817814",
+      "url": "system-client-v1.13-armorgrp.dat"
+    },
+    {
+      "path": "SysTextures/BartzRebirthIcons.utx",
+      "size": 221574,
+      "sha256": "5daade611d8761848332f37b9878aaa03d30491e1632aa38b06d27df374b2cee",
+      "url": "SysTextures-2026.12.07.7-BartzRebirthIcons.utx"
+    },
+    {
+      "path": "Animations/LEESIHOONGundam.ukx",
+      "size": 27222554,
+      "sha256": "08d33cb470583509b56816ae14962648ef7e03608d75c2d0bf5535b9c67103c4",
+      "url": "Animations-2026.12.07.10-LEESIHOONGundam.ukx"
+    },
+    {
+      "path": "Animations/LEESIHOONLuffy.ukx",
+      "size": 29764632,
+      "sha256": "b657cae9c0fc16b9720979c74c30ebd1bcc3f054ee8e4aae584dc8b8fe0b81e2",
+      "url": "Animations-2026.12.07.10-LEESIHOONLuffy.ukx"
+    },
+    {
+      "path": "Animations/LEESIHOONTetsujin.ukx",
+      "size": 40309264,
+      "sha256": "f2dbbc7a54264b3ff40059682f9c1adf7d871a24d627c4f162de99454a7a14cc",
+      "url": "Animations-2026.12.07.10-LEESIHOONTetsujin.ukx"
+    },
+    {
+      "path": "Animations/LEESIHOONToonAtom.ukx",
+      "size": 20804252,
+      "sha256": "2c63c3f60da16f35a3792e67f6b86d26b778de4477cdfef3edc7fa715eb94ef2",
+      "url": "Animations-2026.12.07.10-LEESIHOONToonAtom.ukx"
+    },
+    {
+      "path": "Animations/LEESIHOONToonDipsy.ukx",
+      "size": 19013676,
+      "sha256": "186ef928f0bde3491499f28824717bca3992f1edcf870ba1cebd2b3cfebce30e",
+      "url": "Animations-2026.12.07.10-LEESIHOONToonDipsy.ukx"
+    },
+    {
+      "path": "Animations/LEESIHOONToonDoraemon.ukx",
+      "size": 16860124,
+      "sha256": "de985e092db4113cee2717df04fe8255afb8b364444160d7f349b45e70707f0c",
+      "url": "Animations-2026.12.07.10-LEESIHOONToonDoraemon.ukx"
+    },
+    {
+      "path": "Animations/LEESIHOONToonGoku.ukx",
+      "size": 22454108,
+      "sha256": "15ff885f2243796e185604bac2effc1f2262cce5759c70ac01aae26afd683779",
+      "url": "Animations-2026.12.07.10-LEESIHOONToonGoku.ukx"
+    },
+    {
+      "path": "Animations/LEESIHOONToonLaaLaa.ukx",
+      "size": 20385468,
+      "sha256": "f96509d009bb0020b1726908fbb3a8ed82cf146e72ffd44f594df413fdb21420",
+      "url": "Animations-2026.12.07.10-LEESIHOONToonLaaLaa.ukx"
+    },
+    {
+      "path": "Animations/LEESIHOONToonPo.ukx",
+      "size": 21801084,
+      "sha256": "e31c68f918fad8ba6c9e18ab425db4b032c27a3da86b15d7d6889eb64b767d5a",
+      "url": "Animations-2026.12.07.10-LEESIHOONToonPo.ukx"
+    },
+    {
+      "path": "Animations/LEESIHOONToonTinky.ukx",
+      "size": 18969772,
+      "sha256": "d42424d31b115a7420ac5c56fc653a1d7e473cf4916683ca6d601a958e65002d",
+      "url": "Animations-2026.12.07.10-LEESIHOONToonTinky.ukx"
+    },
+    {
+      "path": "Animations/LEESIHOONZoro.ukx",
+      "size": 25396566,
+      "sha256": "8129d2b7eb0cc98fb5f5bb5172e8a4578390e58bae673ff2b50f7ed15f694235",
+      "url": "Animations-2026.12.07.10-LEESIHOONZoro.ukx"
+    },
+    {
+      "path": "SysTextures/BartzAppearanceFinish.utx",
+      "size": 939870,
+      "sha256": "152cf309823e6620fddaabda75b968f9bdd616b26fd3bef0e4b9fa0ce86b60ab",
+      "url": "SysTextures-2026.12.07.10-BartzAppearanceFinish.utx"
+    },
+    {
+      "path": "SysTextures/BartzGundamFinish.utx",
+      "size": 240593,
+      "sha256": "be60987aaecebbfd0e759f50c1b715ec4777e39455bf028c7f200e60baaac8f2",
+      "url": "SysTextures-2026.12.07.10-BartzGundamFinish.utx"
+    },
+    {
+      "path": "SysTextures/BartzLuffyFinish.utx",
+      "size": 240593,
+      "sha256": "ab29192a9efbfac10be366db8d169b583c56aa046e3f06243c170530a3dbda4b",
+      "url": "SysTextures-2026.12.07.10-BartzLuffyFinish.utx"
+    },
+    {
+      "path": "SysTextures/BartzZoroFinish.utx",
+      "size": 240593,
+      "sha256": "ed063a34e48ffbd310897786cc20203ed9bab009f67a1490cc0e62c5e0bfd854",
+      "url": "SysTextures-2026.12.07.10-BartzZoroFinish.utx"
+    },
+    {
+      "path": "SysTextures/BartzPioneerCape.utx",
+      "url": "SysTextures-client-v1.3-BartzPioneerCape.utx",
+      "size": 1049660,
+      "sha256": "ae499c54c3c2da449f378f76947dd98906eca17464b83d96e5ff9425911ed2ea"
+    },
+    {
+      "path": "SysTextures/BartzOrichalcumIcon.utx",
+      "size": 225749,
+      "sha256": "56b4a7f70bab92b52acb52f2bc2b4f754715fbddd6c35a4c4ebf2445dbb77b3c",
+      "url": "SysTextures-client-v1.5-BartzOrichalcumIcon.utx"
+    },
+    {
+      "path": "SysTextures/BartzSeedTalisman.utx",
+      "size": 267259,
+      "sha256": "891bf4759ec1c3cb546516a90c4501ea918bcb75280878d2b826400f68b0671c",
+      "url": "SysTextures-client-v1.8-BartzSeedTalisman.utx"
+    },
+    {
+      "path": "SysTextures/BartzAgathionBracelet.utx",
+      "size": 221598,
+      "sha256": "060aad281c621b9f09840185dd6c44bb21d7230a471ec89cd526cd20e15b95cd",
+      "url": "SysTextures-client-v1.7-BartzAgathionBracelet.utx"
+    },
+    {
+      "path": "system/npcgrp.dat",
+      "size": 416432,
+      "sha256": "1abb757de4b427cf240d096c369b8524b091b42bf50daef2d9704f9c91330750",
+      "url": "system-client-v1.23-npcgrp.dat"
+    },
+    {
+      "path": "system/BartzNpcWorld.u",
+      "size": 68828,
+      "sha256": "a84d741b948384eea079ffa27d5c9d7622c7dc00adbaf797fd141774ebae3672",
+      "url": "system-client-v1.16-BartzNpcWorld.u"
+    },
+    {
+      "path": "SysTextures/BartzNpcMarks.utx",
+      "size": 1376844,
+      "sha256": "415e43ee499e5c3f239349d36e1db290e1a64e16467c397a35382c0aee8dd46f",
+      "url": "SysTextures-client-v1.15-BartzNpcMarks.utx"
+    },
+    {
+      "path": "system/NevesOma_CityGuard.u",
+      "size": 24625,
+      "sha256": "c39b0895dcac8eecfe8f98b6d60c01975b574ebd551e83b8b870b6ad4d2b521e",
+      "url": "system-client-v1.17-NevesOma_CityGuard.u"
+    },
+    {
+      "path": "Animations/LineageNpcs_NevesOma_CityGuard.ukx",
+      "size": 4935505,
+      "sha256": "bb6c02eedc1a1c6e3c3c276eaf78bd9fa14d768bd34c268c0a4a49c74efe756e",
+      "url": "Animations-client-v1.17-LineageNpcs_NevesOma_CityGuard.ukx"
+    },
+    {
+      "path": "system/BartzArdenNpc.u",
+      "size": 4458,
+      "sha256": "5a6e8ecd6421546919c0c396abcd0bb855140c3aedb7ea69ae1cb2f3fa0c28b3",
+      "url": "system-client-v1.18-BartzArdenNpc.u"
+    },
+    {
+      "path": "SysTextures/BartzArdenLogo.utx",
+      "size": 458892,
+      "sha256": "e38b17461956ebbfa9d22d277551c61be0a3eda0a2918afcb309d425dd6b9417",
+      "url": "SysTextures-client-v1.18-BartzArdenLogo.utx"
+    },
+    {
+      "path": "system/BartzTownIdentityFx.u",
+      "size": 18035,
+      "sha256": "1d73f76ce259074ccb50c7a6909555a535a804f5fe0040b6d5e52d3afd6e5aab",
+      "url": "system-client-v1.21-BartzTownIdentityFx.u"
+    },
+    {
+      "path": "SysTextures/BartzTownShield.utx",
+      "size": 524484,
+      "sha256": "38cf7338738cf8322c4d4e404714e85b782eea2730fbf76c28aecc3615f66962",
+      "url": "SysTextures-client-v1.20-BartzTownShield.utx"
+    },
+    {
+      "path": "system/BartzArdenSafeFx.u",
+      "url": "system-client-v1.23-BartzArdenSafeFx.u",
+      "size": 6067,
+      "sha256": "0256dbb40455fb3d7ffbb2698002e331176ccc4102db782d857fcad6f0c91d56"
+    },
+    {
+      "path": "system/BartzTownSafeFx.u",
+      "url": "system-client-v1.23-BartzTownSafeFx.u",
+      "size": 63694,
+      "sha256": "9b28a4635fbe3ee88a7214d43bbd18cbd19938fa8283391c632c2034df660e6b"
+    }
+  ]
+}
